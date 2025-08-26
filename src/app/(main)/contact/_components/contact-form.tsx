@@ -50,13 +50,18 @@ const ContactFormComponent = () => {
                 <a href="mailto:shylesh@hd-group.in">
                   shylesh@hd-group.in{" | "}
                 </a>
-                <a href="mailto:hannamangalore@outlook.com">
-                  hannamangalore@outlook.com
+                <a href="mailto:support@hdgroupmangalore.com">
+                  support@hdgroupmangalore.com
                 </a>
                 <br />
                 {" | "}
-                <a href="mailto:fs30.shyleshkiran@way2wealth.com">
-                  fs30.shyleshkiran@way2wealth.com{" | "}
+                <a href="mailto:contact@hdgroupmangalore.com">
+                  contact@hdgroupmangalore.com{" | "}
+                </a>
+                <br />
+                {" | "}
+                <a href="mailto:sales@hdgroupmangalore.com">
+                  sales@hdgroupmangalore.com{" | "}
                 </a>
               </p>
             </div>
